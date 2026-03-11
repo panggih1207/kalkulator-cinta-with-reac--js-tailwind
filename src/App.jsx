@@ -1,17 +1,11 @@
-import React from 'react'
+import Calculator from "./components/calculator.jsx";
 
-const App = () => {
+function App() {
   return (
-    <div className='bg-green-500 justify-center flex items-center '>
-      
-      <h1 className=' bg-red-600'>
-        ys tech
-      </h1>
-
-
-
+    <div className="min-h-screen bg-gray-800 flex items-center justify-center">
+      <Calculator />
     </div>
-  )
+  );
 }
 
-export default App
+export default App;
